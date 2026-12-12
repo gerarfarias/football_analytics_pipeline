@@ -47,9 +47,14 @@ def download_seasons(season):
 #-------------------------------------------------------------------------------------------------------------------------------------------------
 
 if __name__ == "__main__":
-    seasons = ["1415","1516","1617","1718","1819","1920","2021","2122","2223","2324","2425","2526","999999"]
+    #seasons = ["1415","1516","1617","1718","1819","1920","2021","2122","2223","2324","2425","2526","999999"]
+
+    #TAKE INPUT FROM USER
+    seasons = input("Enter seasons to download (comma-separated, e.g., 1415,1516,1617): ")
+    seasons = seasons.split(",")
 
     #LOOP THROUGH SEASONS AND CALL THE DOWNLOAD DATA
+
     for season in seasons:
             download_seasons(season)
 
